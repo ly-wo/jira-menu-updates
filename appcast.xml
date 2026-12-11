@@ -1,0 +1,24 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Jira Menu</title>
+        <item>
+            <title>1.5.27</title>
+            <pubDate>Fri, 11 Dec 2026 21:19:50 +0800</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>1.5.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Jira Menu 1.5.27
+
+此版本提供 Jira 和 Alert 记录的 AI 草稿入口，以及针对同一通知事件的多条推送规则。
+
+需要 macOS 14 或更新版本，支持 Apple 芯片和 Intel。更新清单及安装归档使用 Jira Menu 的 Ed25519 签名，应用包采用 ad hoc 代码签名。
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/ly-wo/jira-menu-updates/main/releases/v1.5.27/Jira-Menu-1.5.27-41.zip" length="5794496" type="application/octet-stream" sparkle:edSignature="2Smdtiut8yQqTvzqCLZ4e4IL30UFB5H/kV5tGczq5/Dtnh9RC9DPdEIuF//LBtjM4wAPixlA3BJhDbufr3apAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: EiJHGOSI/nkJNFGDHS7+k+3SJPjuiRMJRW4HVamIXk+ZytJU1FmaVyf1MzWAu2NDpFmOHb1TCfvicOEhxfvbCg==
+length: 1451
+-->
